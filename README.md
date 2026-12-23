@@ -1,6 +1,8 @@
-# AdvanceAlgoGroup4
+# Sorting Algorithm Visualizer
 
-SortingAlgorithms
+A Python desktop app, built with PyQt5 and Matplotlib, for visualizing and comparing eight sorting algorithms: bubble, insertion, selection, merge, quick, heap, counting and radix sort.
+
+- **Write-up and demo video:** https://keshav.codes/algorithm-analyzer/
 
 ## Instructions to run the Application ( MacOS )
 
